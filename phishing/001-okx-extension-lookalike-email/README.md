@@ -66,16 +66,15 @@ Defanged URL: hxxps://<...>
 |---|---|
 | VirusTotal / urlscan.io on the URL | No security vendor flagged the IP as malicious. |
 | AbuseIPDB on 5[.]188[.]28[.]177 | <result and date> |
-| Extension ID vs OKX's official listing | <match or mismatch> |
-| Domain age (WHOIS) | <result> |
+| Extension ID vs OKX's official listing | No matching search result found. |
+| Domain age (WHOIS) | Creation year: 2005 |
 
 ## Analysis
 <Forged, compromised system, or misused sender? The name hpayMonitorPlatform suggests
 an internal monitoring account. Say which explanation the evidence supports.>
 
 ## Verdict
-Likely phishing or brand impersonation, medium-high confidence. Not confirmed
-malicious: the extension was not analyzed.
+Likely malicious OKX brand impersonation – High confidence. The extension ID in the email does not match the verified OKX Wallet extension. An independent extension-tracking source reports that the identified extension was removed from the Chrome Web Store due to malware. VirusTotal did not flag the IP or URL at the time of checking. The actual behaviour of the extension has not been independently examined.
 
 ## Recommendations
 - Block the sender, the domain and the hosting IP
@@ -87,4 +86,6 @@ malicious: the extension was not analyzed.
 T1566.002 Phishing: Spearphishing Link
 
 ## What I learned
-<one or two sentences>
+1. I learned how to investigate suspicious emails by analysing email headers, sender details, Received paths, and SPF, DKIM, and DMARC authentication results.
+2. I learned to decode Base64 email content, identify Unicode lookalike URLs, investigate browser extension IDs, and check IPs and URLs using threat intelligence tools.
+3. I learned to collect IOCs, map findings to MITRE ATT&CK, assess phishing risk with evidence, and document a professional SOC investigation on GitHub.
