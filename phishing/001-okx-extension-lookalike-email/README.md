@@ -48,9 +48,9 @@ Defanged URL: hxxps://<...>
 
 ## Evidence
 ![Email headers](evidence/01-email-headers.png)
-![Authentication results](evidence/02-authentication-results.png)
-![Received chain](evidence/03-received-chain.png)
-![Lookalike URL](evidence/04-lookalike-url.png)
+![Authentication results](evidence/03-authentication-results.png)
+![Received chain](evidence/02-received-headers.png)
+![Lookalike URL](evidence/04-decoded-email-body.png)
 
 ## Indicators of compromise
 | Type | Value |
