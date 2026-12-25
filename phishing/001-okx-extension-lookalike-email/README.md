@@ -47,7 +47,7 @@ The Chrome Web Store link contains Unicode lookalike characters in its path
 Defanged URL: hxxps://<...>
 
 ## Evidence
-![Email headers](evidence/01-email-headers.png)
+![Email headers](evidence/01-email-header.png)
 ![Authentication results](evidence/03-authentication-results.png)
 ![Received chain](evidence/02-received-headers.png)
 ![Lookalike URL](evidence/04-decoded-email-body.png)
