@@ -64,7 +64,7 @@ Defanged URL: hxxps://<...>
 ## Additional checks
 | Check | Result |
 |---|---|
-| VirusTotal / urlscan.io on the URL | <result and date> |
+| VirusTotal / urlscan.io on the URL | No security vendor flagged the IP as malicious. |
 | AbuseIPDB on 5[.]188[.]28[.]177 | <result and date> |
 | Extension ID vs OKX's official listing | <match or mismatch> |
 | Domain age (WHOIS) | <result> |
