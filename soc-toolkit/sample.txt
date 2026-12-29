@@ -1,0 +1,21 @@
+SOC SECURITY EVENT REPORT
+Date: 2026-12-29
+Source: Windows endpoint security and network monitoring logs
+Host: WS-014
+Severity: Medium
+
+[09:14:02] ALERT: Multiple failed login attempts detected from source IP 185.220.101.1.
+[09:14:18] NETWORK: Connection attempt to suspicious domain login-check-example.com.
+[09:14:23] PROXY: User requested URL https://login-check-example.com/account/verify
+[09:15:01] EMAIL: Message received from security-alert@example.org with a link to http://update-example.net/download
+[09:15:44] FILE: Suspicious attachment "invoice_update.exe" downloaded.
+[09:15:45] HASH: MD5 44d88612fea8a8f36de82e1278abb02f
+[09:15:46] HASH: SHA1 da39a3ee5e6b4b0d3255bfef95601890afd80709
+[09:15:47] HASH: SHA256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+[09:16:12] DNS: Lookup for cdn-update42.example.com from 192.0.2.45.
+[09:16:30] FIREWALL: Outbound connection blocked to 203.0.113.77.
+[09:17:02] ALERT: Another request to https://cdn-update42.example.com/payload/file.exe was blocked.
+
+ANALYST NOTE:
+These are fictional training indicators. The IP addresses use documentation/test ranges where applicable.
+Do not treat these indicators as real malicious infrastructure.
