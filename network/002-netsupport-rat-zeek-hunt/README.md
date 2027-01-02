@@ -59,9 +59,28 @@ These would strengthen the conclusion and are next steps:
   `Content-Length: 22`. I did not compare the message types.
 
 ## Evidence
-![Top talkers](evidence/01-top-talkers.png)
-![POST requests](evidence/02-http-fakeurl-posts.png)
-![TCP stream](evidence/03-follow-tcp-stream.png)
+
+![Host identification](evidence/01-host-identification.png)
+*Connections per internal host. 10.2.28.88 is the host of interest.*
+
+![Destination analysis](evidence/02-destination-analysis.png)
+*Destinations contacted by 10.2.28.88.*
+
+![Service and port analysis](evidence/03-service-port-analysis.png)
+*Services used by the host: DNS, LDAP, Kerberos, SMB and RPC.*
+
+![DNS investigation](evidence/04-dns-investigation.png)
+*DNS queries, including the failed WPAD lookups.*
+
+![HTTP investigation](evidence/05-http-investigation.png)
+*Repeated POST requests to /fakeurl.htm on the external IP.*
+
+![HTTP payload analysis](evidence/06-http-payload-analysis.png)
+*TCP stream showing CMD=POLL and the server's CMD=ENCD reply.*
+
+![TLS analysis](evidence/07-tls-analysis.png)
+*No TLS record for the suspicious IP, so the traffic was cleartext HTTP.*
+
 
 ## Indicators of compromise
 | Type | Value |
